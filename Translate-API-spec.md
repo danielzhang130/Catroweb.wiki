@@ -23,3 +23,18 @@ JSON
 }
 ```
 
+
+- Edge cases and errors
+  - Server returned errors
+
+    All server returned unexpected response should result in redirect to translate.google.com
+  - Server internal errors
+      - Current API unavailable, returns error or quota exceeded
+
+        Try next API if possible, or return error
+      - Invalid query parameters, ie, invalid id, invalid language
+
+        Return error
+  - UI for choosing source and target languages
+
+    Source and target cannot be the same
