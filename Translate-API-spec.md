@@ -1,4 +1,8 @@
-- Endpoint: TBD
+- Endpoint: 
+   - Project `/translateProject`
+
+   - Comment `/translateComment`
+
 
 - Method: GET
 
