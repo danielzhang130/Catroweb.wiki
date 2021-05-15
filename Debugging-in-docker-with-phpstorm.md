@@ -1,10 +1,21 @@
-/etc/php/7.4/[cli|apache2]/php.ini
+
+## /etc/php/7.4/[cli|apache2]/php.ini
+### xdebug 2
 
 ```
 xdebug.mode=coverage
 xdebug.remote_enable=on
 xdebug.remote_host = host.docker.internal
 ```
+
+### xdebug 3
+
+```
+xdebug.mode=debug
+xdebug.client_host = host.docker.internal
+```
+
+## then
 
 `service apache2 reload`(not restart)
 
