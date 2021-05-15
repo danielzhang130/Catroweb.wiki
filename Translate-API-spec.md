@@ -1,15 +1,13 @@
-- Endpoint: 
-   - Project `/translateProject`
+- Endpoint:  (Format similar to http://developer.catrobat.org/Catroweb-API/#/)
+   - Project `/api/project/{id}/translate`
 
-   - Comment `/translateComment`
-
+   - Comment `/api/comment/{id}/translate`
 
 - Method: GET
 
 - Request:
 
     - Parameters
-         - Project or comment ID
          - Target language
          - Optional source language for manual selection
 
