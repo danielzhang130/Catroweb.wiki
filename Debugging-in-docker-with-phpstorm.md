@@ -6,7 +6,9 @@ xdebug.remote_enable=on
 xdebug.remote_host = host.docker.internal
 ```
 
-service apache2 reload (not restart)
+`service apache2 reload`(not restart)
+
+### Debug PHPUnit
 
 run phpunit from cli and connect to phpstorm
 
