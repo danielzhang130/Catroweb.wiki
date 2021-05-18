@@ -26,6 +26,7 @@ JSON
 ```
 
 - Language tag format
+  - Use 2-character lower case ISO-639-1 language code
   - Use 5-character BCP 47 Language Tags similar to those defined in https://www.techonthenet.com/js/language_tags.php
     - i.e. two lower case ISO-639-1 language code, hyphen, two upper case ISO 3166 country code
 
