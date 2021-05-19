@@ -8,8 +8,8 @@
 - Request:
 
     - Parameters
-         - Target language
-         - Optional source language for manual selection
+         - `target_language`: Target language
+         - `source_language`: Optional source language for manual selection
 
 - Response:
  
