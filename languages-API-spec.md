@@ -9,6 +9,6 @@ array of object below:
 ```
 {
     language_code: 'en' or 'en-US', // 2 or 5 character code
-    display_text: 'English' or 'Englist (United States)'
+    display_text: 'English' or 'English (United States)'
 }
 ```
