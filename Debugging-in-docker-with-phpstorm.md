@@ -31,3 +31,7 @@ export PHP_IDE_CONFIG=serverName=SomeName
 ```
 
 where SomeName is the name of the server configured on the Languages & Frameworks | PHP | Servers page of the Settings/Preferences dialog Ctrl+Alt+S .
+
+## Update docker image with git without purging database
+
+After pulling and rebasing from upstream, run `docker-compose -f .\docker-compose.dev.yml build --no-cache app.catroweb`
