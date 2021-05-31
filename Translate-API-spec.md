@@ -1,7 +1,7 @@
 - Endpoint:  (Format similar to http://developer.catrobat.org/Catroweb-API/#/)
-   - Project `/api/project/{id}/translate`
+   - Project `/translate/project/{id}`
 
-   - Comment `/api/comment/{id}/translate`
+   - Comment `/translate/comment/{id}`
 
 - Method: GET
 
