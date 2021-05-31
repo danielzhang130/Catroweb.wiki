@@ -1,6 +1,5 @@
 - Endpoint: `/languages`
 - Method: `GET`
-- Cache: 1 day?
 
 ## Response:
 
