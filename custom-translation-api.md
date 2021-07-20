@@ -1,4 +1,4 @@
-field = {title, description, credit}
+field = {name, description, credit}
 
 ## GET /translate/custom/project/{id}?field={field}
 
