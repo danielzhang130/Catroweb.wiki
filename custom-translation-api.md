@@ -1,17 +1,17 @@
 field = {title, description, credit}
 
-## GET /translate/project/custom/{field}/{id}
+## GET /translate/custom/project/{id}?field={field}
 
 Return current value, or 404 not found
 
-## HEAD /translate/project/custom/{field}/{id}
+## HEAD /translate/custom/project/{id}?field={field}
 
 Same as GET, except only header and status code are returned
 
-## PUT /translate/project/custom/{field}/{id}/{text}
+## PUT /translate/custom/project/{id}?field={field}&text={text}
 
 Sets new translation, replaces old value if exists
 
-## DELETE /translate/project/custom/{field}/{id}
+## DELETE /translate/custom/project/{id}?field={field}
 
 Delete translation, noop if not exists
