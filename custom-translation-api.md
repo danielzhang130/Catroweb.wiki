@@ -15,3 +15,7 @@ Sets new translation, replaces old value if exists
 ## DELETE /translate/custom/project/{id}?language={lang}
 
 Delete translation, noop if not exists
+
+## GET /translate/custom/project/list/{id}
+
+List in json array language codes with translation defined
